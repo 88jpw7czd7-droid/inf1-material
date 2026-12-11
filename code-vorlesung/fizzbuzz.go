@@ -1,6 +1,10 @@
 import "fmt"
 
-func main(){
+func main() {
+		fizzbuzz()
+	}
+
+func fizzbuzz(){
 	for i := 1; i <= 10; i++ {
 		if i%3 == 0 && i%5 == 0 {
 			fmt.Println("FizzBuzz")
